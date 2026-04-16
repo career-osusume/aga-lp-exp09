@@ -1,0 +1,1678 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>失敗談データから見えた最強のAGA治療</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ===== リセット & ベース ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #333;
+  background: #fff;
+  line-height: 1.8;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+
+/* ===== ページラッパー ===== */
+.page-wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 16px 80px;
+}
+
+/* ===== サムネイル ===== */
+.lp-thumb { margin-bottom: 0; }
+.lp-thumb img { width: 100%; }
+
+/* ===== コンテンツ本体 ===== */
+.post-content { margin-top: 80px; }
+
+/* ===== ライターコメント（吹き出し行） ===== */
+.writer-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 60px 0 20px;
+}
+.writer-row img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.writer-row p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== ライタープロフィールBOX ===== */
+.writer-box {
+  background: #f1faf9;
+  border-radius: 4px;
+  padding: 20px 16px;
+  margin-bottom: 40px;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ===== 汎用 margin ===== */
+.mt-40  { margin-top: 40px; }
+.mt-60  { margin-top: 60px; }
+.mt-80  { margin-top: 80px; }
+.mt-120 { margin-top: 120px; }
+.mt-160 { margin-top: 160px; }
+.mb-20  { margin-bottom: 20px; }
+.mb-40  { margin-bottom: 40px; }
+
+/* ===== 見出しテキスト（大） ===== */
+.heading-center {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 80px 0 20px;
+}
+.heading-center .teal { color: #1897a0; }
+.heading-center .red  { color: #cc2e23; }
+
+.heading-big {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #cc2e23;
+  line-height: 1.6;
+  margin: 160px 0 20px;
+}
+
+/* ===== 補足ボックス（赤枠） ===== */
+.info-box {
+  background: #fff0f0;
+  border-radius: 8px;
+  padding: 20px 16px;
+  margin: 20px 0;
+}
+.info-box-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.info-box-title svg { flex-shrink: 0; margin-top: 2px; }
+.info-box-title p {
+  font-size: 15px;
+  font-weight: 700;
+  color: #d1291e;
+  line-height: 1.5;
+}
+.info-box-body {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #191919;
+}
+
+/* ===== チェックリストBOX ===== */
+.checklist-box {
+  background: #f1faf9;
+  border-radius: 8px;
+  padding: 32px 20px;
+  margin: 20px 0;
+}
+.checklist-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.checklist-item + .checklist-divider + .checklist-item { margin-top: 0; }
+.checklist-num {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1897a0;
+  line-height: 1;
+  flex-shrink: 0;
+  width: 36px;
+  opacity: .85;
+}
+.checklist-body h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #191919;
+  margin-bottom: 6px;
+  line-height: 1.5;
+}
+.checklist-body p {
+  font-size: 14px;
+  color: #191919;
+  line-height: 1.7;
+}
+.checklist-divider {
+  border: none;
+  border-top: 1px dashed #C8C8C8;
+  margin: 20px 0;
+}
+
+/* ===== テキスト中央揃え ===== */
+.text-center { text-align: center; }
+
+/* ===== しかし… テキスト ===== */
+.shikashi {
+  text-align: center;
+  font-size: 15px;
+  color: #333;
+  margin: 160px 0 40px;
+}
+
+/* =================================================================
+   ② 冒頭CTAバナー（追加要素）
+   ================================================================= */
+.top-cta-bar {
+  background: #f1faf9;
+  border: 2px solid #1897a0;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.top-cta-bar__label {
+  font-size: 12px;
+  color: #1897a0;
+  font-weight: 700;
+  margin-bottom: 10px;
+  letter-spacing: .06em;
+}
+.top-cta-bar__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #cc2e23;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  filter: drop-shadow(0 2px 0 #960c02);
+  width: 100%;
+}
+.top-cta-bar__btn::after {
+  content: "";
+  display: inline-block;
+  width: 7px; height: 12px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='4' height='7' viewBox='0 0 4 7' fill='none'><path d='M.5.5l3 3-3 3' stroke='white' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+}
+
+/* =================================================================
+   ① 銀クリ一択バナー（追加要素）
+   ================================================================= */
+.ichitaku-block {
+  border: 3px solid #cc2e23;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 0 0 0;
+  scroll-margin-top: 20px;
+}
+.ichitaku-block__head {
+  background: #cc2e23;
+  padding: 10px 16px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: .1em;
+}
+.ichitaku-block__body {
+  background: #fff8f8;
+  padding: 24px 16px 20px;
+  text-align: center;
+}
+.ichitaku-block__title {
+  font-size: clamp(20px, 5vw, 28px);
+  font-weight: 900;
+  color: #1a1a1a;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+.ichitaku-block__title .accent { color: #cc2e23; }
+.ichitaku-block__sub {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 18px;
+}
+.ichitaku-reasons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+.ichitaku-reason {
+  background: #fff0f0;
+  border: 1px solid #f5c0c0;
+  border-radius: 6px;
+  padding: 10px 10px;
+}
+.ichitaku-reason__num {
+  font-size: 9px;
+  font-weight: 700;
+  color: #cc2e23;
+  letter-spacing: .08em;
+  margin-bottom: 4px;
+}
+.ichitaku-reason__text {
+  font-size: 11px;
+  color: #333;
+  line-height: 1.6;
+}
+.ichitaku-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #cc2e23;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  filter: drop-shadow(0 2px 0 #960c02);
+  width: 100%;
+}
+.ichitaku-cta::after {
+  content: "";
+  display: inline-block;
+  width: 7px; height: 12px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='4' height='7' viewBox='0 0 4 7' fill='none'><path d='M.5.5l3 3-3 3' stroke='white' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+}
+
+/* =================================================================
+   ③ 詳細比較表（追加要素）
+   ================================================================= */
+.detail-table-section { margin: 24px 0 0; }
+.detail-table-section__eyebrow {
+  display: inline-block;
+  background: #1897a0;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  padding: 3px 12px;
+  border-radius: 100px;
+  margin-bottom: 8px;
+}
+.detail-table-section__title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+.detail-table-section__desc {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+.detail-table-wrap {
+  overflow-x: auto;
+  border-radius: 6px;
+  border: 1px solid #c3d8da;
+  -webkit-overflow-scrolling: touch;
+}
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  min-width: 500px;
+  table-layout: fixed;
+}
+.detail-table thead th {
+  background: #1897a0;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 9px 6px;
+  text-align: center;
+  border: 1px solid #c3d8da;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+.detail-table thead th.col-label {
+  background: #e5f5f3;
+  color: #2b5b5f;
+  width: 18%;
+}
+.detail-table thead th.col-ginkuri {
+  background: #fff7d5;
+  color: #d1291e;
+  font-weight: 900;
+  border-left: 2px solid #cc2e23;
+  border-right: 2px solid #cc2e23;
+  width: 22%;
+}
+.detail-table thead th.col-other { width: 15%; }
+.detail-table tbody td {
+  padding: 9px 6px;
+  text-align: center;
+  vertical-align: middle;
+  color: #333;
+  line-height: 1.5;
+  border: 1px solid #c3d8da;
+  font-size: 12px;
+}
+.detail-table tbody td.col-label {
+  text-align: left;
+  font-weight: 700;
+  color: #2b5b5f;
+  font-size: 11px;
+  background: #e5f5f3;
+  padding: 9px 8px;
+  white-space: nowrap;
+}
+.detail-table tbody td.col-ginkuri {
+  background: #fff7d5;
+  border-left: 2px solid #cc2e23;
+  border-right: 2px solid #cc2e23;
+  font-weight: 700;
+  color: #d1291e;
+}
+.detail-table .row-total td {
+  background: #1897a0;
+  color: #fff;
+  font-weight: 700;
+}
+.detail-table .row-total td.col-ginkuri {
+  background: #cc2e23;
+  color: #fff;
+  font-weight: 900;
+  font-size: 13px;
+  border-left: 2px solid #cc2e23;
+  border-right: 2px solid #cc2e23;
+}
+.detail-table .row-total td.col-label {
+  background: #1897a0;
+  color: #fff;
+}
+.best-tag {
+  display: inline-block;
+  background: #cc2e23;
+  color: #fff;
+  font-size: 8px;
+  font-weight: 700;
+  padding: 1px 4px;
+  border-radius: 2px;
+  margin-left: 2px;
+  vertical-align: middle;
+  line-height: 1.4;
+}
+/* 折りたたみ */
+.expand-rows { display: none; }
+.expand-rows.is-open { display: table-row-group; }
+.expand-rows td {
+  background: #fafafa !important;
+  color: #888 !important;
+  font-weight: 400 !important;
+}
+.expand-rows td.col-ginkuri {
+  background: #fffdf0 !important;
+  color: #bbb !important;
+}
+.expand-rows td.col-label {
+  background: #f0f7f7 !important;
+  color: #2b5b5f !important;
+  font-size: 10px !important;
+}
+.expand-toggle-wrap { text-align: center; margin-top: 10px; }
+.expand-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 1px solid #1897a0;
+  color: #1897a0;
+  font-size: 12px;
+  font-family: "Noto Sans JP", sans-serif;
+  padding: 8px 18px;
+  border-radius: 100px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.expand-toggle-btn .arr { font-size: 9px; transition: transform .3s; }
+.expand-toggle-btn.is-open .arr { transform: rotate(180deg); }
+.detail-table-note {
+  font-size: 10px;
+  color: #999;
+  line-height: 1.7;
+  margin-top: 8px;
+}
+
+/* =================================================================
+   元のLP 比較表（横並び）
+   ================================================================= */
+.orig-table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 20px 0;
+}
+.orig-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  background: #fff7d5;
+  min-width: 480px;
+}
+.orig-table td, .orig-table th {
+  border: 1px solid #c3d8da;
+  padding: 8px;
+  vertical-align: middle;
+  line-height: 1.5;
+}
+.orig-table .head-row td {
+  background: #1897a0;
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px;
+}
+.orig-table .label-th {
+  background: #e5f5f3;
+  color: #2b5b5f;
+  font-weight: 700;
+  font-size: 13px;
+  text-align: center;
+  width: 20%;
+}
+.orig-table .item-header-th {
+  background: #74bdc2;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  text-align: center;
+  width: 20%;
+}
+.orig-table .ginkuri-col {
+  background: #fff7d5;
+  text-align: center;
+}
+.orig-table .other-col {
+  text-align: center;
+  color: #5f5f5f;
+  font-size: 13px;
+}
+.orig-table .ginkuri-red { color: #d1291e; font-weight: 700; }
+.orig-table .ginkuri-price { font-size: 16px; }
+.orig-table .small { font-size: 12px; color: #5f5f5f; }
+/* CTAボタン（元LP準拠） */
+.btn-red {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #cc2e23;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  filter: drop-shadow(0 2px 0 #960c02);
+  width: 100%;
+  margin: 20px 0;
+}
+.btn-red::after {
+  content: "";
+  display: inline-block;
+  width: 8px; height: 14px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='4' height='7' viewBox='0 0 4 7' fill='none'><path d='M.5.5l3 3-3 3' stroke='white' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+}
+.btn-gray {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #a9a9a9;
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 10px 8px;
+  border-radius: 4px;
+  text-decoration: none;
+  filter: drop-shadow(0 2px 0 #777);
+  font-size: 12px;
+}
+.btn-gray::after {
+  content: "";
+  display: inline-block;
+  width: 6px; height: 10px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='4' height='7' viewBox='0 0 4 7' fill='none'><path d='M.5.5l3 3-3 3' stroke='white' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat center / contain;
+}
+
+/* =================================================================
+   クリニックBOX
+   ================================================================= */
+.clinic-box {
+  border-radius: 8px;
+  padding: 32px 20px 48px;
+  margin: 20px 0;
+}
+.clinic-box--yellow { background: #fef8d0; }
+.clinic-box--green  { background: #f1faf9; }
+.clinic-subtitle {
+  display: inline-block;
+  background: #1897a0;
+  color: #fff;
+  font-size: 13px;
+  padding: 4px 16px;
+  border-radius: 100px;
+  margin: 0 auto 4px;
+  display: block;
+  width: fit-content;
+  text-align: center;
+}
+.clinic-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  margin: 4px 0 16px;
+}
+.table-section-title {
+  background: #1897a0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  padding: 8px;
+  margin-bottom: 0;
+}
+.table-inner {
+  border: 1px solid #c3d8da;
+  padding: 16px;
+  background: #fff;
+  margin-bottom: 16px;
+}
+/* 料金テーブル */
+.plan-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.plan-table th {
+  background: #e3f0fa;
+  text-align: center;
+  padding: 8px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+}
+.plan-table th.green-bg { background: #e4f5f2; }
+.plan-table td {
+  text-align: center;
+  padding: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.plan-price { font-size: 20px; font-weight: 700; color: #cc2e23; }
+/* チェックリスト（クリニック用） */
+.clinic-check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #c3d8da;
+  font-size: 14px;
+}
+.clinic-check-item:last-child { border-bottom: none; padding-bottom: 0; }
+.clinic-check-item img { width: 20px; flex-shrink: 0; }
+/* 口コミ */
+.review-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #c3d8da;
+}
+.review-item:last-child { border-bottom: none; padding-bottom: 0; }
+.review-item img { width: 48px; flex-shrink: 0; }
+.review-stars { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+.review-stars .star { color: #e28f27; }
+.review-text { font-size: 14px; line-height: 1.7; color: #333; }
+
+/* ===== フッター ===== */
+.lp-footer {
+  background: #454545;
+  color: #fff;
+  padding: 32px 16px;
+  margin-top: 80px;
+  text-align: center;
+}
+.lp-footer a { color: #ccc; font-size: 13px; }
+.lp-footer .copyright { font-size: 12px; color: #aaa; margin-top: 8px; }
+
+/* ===== レスポンシブ ===== */
+@media(max-width:480px){
+  .ichitaku-reasons { grid-template-columns: 1fr; }
+  .detail-table { min-width: 420px; }
+  .orig-table { min-width: 400px; }
+  .clinic-box { padding: 24px 12px 40px; }
+}
+</style>
+</head>
+<body>
+
+<div class="page-wrap">
+
+  <!-- サムネイル -->
+  <div class="lp-thumb">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/アイキャッチ00-1.png" alt="">
+  </div>
+
+  <div class="post-content">
+
+    <!-- ============================================================
+         ② 冒頭CTAバナー（追加要素）
+         ============================================================ -->
+    <div class="top-cta-bar" style="margin-top:32px;">
+      <p class="top-cta-bar__label">▼ 結論だけ先に知りたい方はこちら</p>
+      <a href="#ginkuri-ichitaku" class="top-cta-bar__btn">
+        【結論】AGA治療は銀クリ一択です
+      </a>
+    </div>
+
+    <!-- ライター紹介 -->
+    <div class="writer-row" style="margin-top:24px;">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>私は、AGA選び方サイト編集部の阿部です。<br>AGAでよくある相談と考察をお話したいと思います。</p>
+    </div>
+
+    <div class="writer-box">
+      <strong>編集部　阿部 拓海</strong><br>
+      30代になり、おでこの広がりや生え際の後退がきになってきた。<br>
+      手遅れになる前にヘアケアをしたいと思い、AGA治療をはじめた。
+    </div>
+
+    <!-- text1 画像 -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/text1-1024x150.png" alt="" style="width:100%;margin-bottom:20px;">
+
+    <!-- img-01 -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/img-01.jpg" alt="" style="width:100%;margin-bottom:40px;">
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>表だけでみたら、オンラインでいいじゃん！<br>処方内容も同じものだし、対面と変わらないでしょ<br>と思う人が多いでしょう。</p>
+    </div>
+
+    <!-- 02.png -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/02.png" alt="" style="width:100%;margin:24px 0 40px;">
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>そして、データを見るに、<br>期間は半年~1年くらいだな。と思われて治療されている<br>方が多いと思います。</p>
+    </div>
+
+    <!-- しかし -->
+    <p class="shikashi">しかし…</p>
+
+    <p class="heading-big">この選び方で失敗する可能性が<br>高いこと知っていますか？</p>
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>「最初だけ効果を感じられたが、ある時から増えなくなった。<br>どうしてだ？？」<br>日に日に疑問が増えていっていった。おかしいな・・・<br><br>という声が散見されます。</p>
+    </div>
+
+    <p class="text-center mt-60" style="font-size:15px;line-height:1.8;">オンラインでは効果がみられなかったので、<br>「おかしいな」と思い、<br>思い切って対面のクリニックに行くことに。</p>
+
+    <!-- 03.png -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/03.png" alt="" style="width:100%;margin:40px 0;">
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>ようやく納得できる治療法に出会えた！<br>ということになることが多いようです。</p>
+    </div>
+
+    <!-- graph -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/graph-940x1024.jpg" alt="" style="width:100%;margin:40px 0 20px;">
+
+    <!-- 補足BOX -->
+    <div class="info-box">
+      <div class="info-box-title">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm1 15H9v-2h2v2zm0-4H9l-.5-6h3L11 11z" fill="#D1291E"/></svg>
+        <p>だから「ちゃんと診てくれる対面クリニック」を選ぶことが大事</p>
+      </div>
+      <p class="info-box-body">銀座総合美容クリニックでは、治療開始前に血液検査で健康チェックを実施。副作用リスクを事前に把握した上で処方を決めるため、「薬が体に合わなかった」という事態を防げます。280万人の実績はこうした丁寧な診療の積み重ねです。</p>
+    </div>
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>ここからは、この失敗談についての考察を話します。</p>
+    </div>
+
+    <!-- どうして効果が出づらかったのか -->
+    <p class="heading-center mt-80">どうして<span class="teal">効果</span>が出づらかったのか</p>
+
+    <!-- img2 -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/img2-1024x477.png" alt="" style="width:100%;margin:20px 0;">
+
+    <!-- 補足BOX -->
+    <div class="info-box">
+      <div class="info-box-title">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm1 15H9v-2h2v2zm0-4H9l-.5-6h3L11 11z" fill="#D1291E"/></svg>
+        <p>では、どうやって正確に測定するのか？</p>
+      </div>
+      <p class="info-box-body">銀座総合美容クリニックは特許技術「スキャビジョン」で頭皮を600枚3D撮影してAI分析。毛量・毛根状態を数値化し、その数字をもとに処方を決める。「なんとなく診て薬を出す」ではなく、データで処方量を最適化できる唯一のクリニックです。</p>
+    </div>
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>最近流行りのオンライン診療も、結局カメラ越しだし、<br>量がどれくらい増えたかイマイチわからない<br>ミスの確率が高い、というのも聞くよな。<br>結局、最短で効果を感じるには対面診療の方がよさそう。</p>
+    </div>
+
+    <!-- 04.png -->
+    <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/04.png" alt="" style="width:100%;margin:60px 0 40px;">
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>アンケートにも書いてある！！！<br>同じ治療内容でも個人差があるから、対面で調整を<br>してもらったほうがよかったんだ！</p>
+    </div>
+
+    <!-- 補足BOX -->
+    <div class="info-box" style="margin-top:20px;">
+      <div class="info-box-title">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 0C4.477 0 0 4.477 0 10s4.477 10 10 10 10-4.477 10-10S15.523 0 10 0zm1 15H9v-2h2v2zm0-4H9l-.5-6h3L11 11z" fill="#D1291E"/></svg>
+        <p>補足：このデータは銀座総合美容クリニックの実績データです</p>
+      </div>
+      <p class="info-box-body">対面診療＋オンラインで効果あり<strong style="color:#d1291e;">99.20%</strong>という数字は、銀クリが対面での精密検査（スキャビジョン）と個別処方調整を行っているからこそ出せる数字。「対面ならどこでも同じ」ではありません。</p>
+    </div>
+
+    <!-- 結局どこがいいの -->
+    <p class="heading-center mt-120"><span class="teal">結局どこがいいの？</span></p>
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>失敗を避けるためには、<strong>対面治療をまず受ける</strong>ほうがよさそう。ただし、<strong>途中からオンラインに切り替えてすすめられるようなところのほうが続けやすい</strong>！<br><br>こんなところあるのか？</p>
+    </div>
+
+    <!-- 3つのこと -->
+    <p class="heading-center mt-60">対面クリニックを選ぶときに<br><span class="teal">確認したい3つのこと</span></p>
+
+    <div class="checklist-box">
+      <div class="checklist-item">
+        <div class="checklist-num">01</div>
+        <div class="checklist-body">
+          <h3>検査できちんと状態を把握してくれるか</h3>
+          <p>対面でも「目で見て終わり」のクリニックは多い。毛量・毛根の状態を数値で測定・記録してくれるかどうかで、処方の精度が大きく変わる。</p>
+        </div>
+      </div>
+      <hr class="checklist-divider">
+      <div class="checklist-item">
+        <div class="checklist-num">02</div>
+        <div class="checklist-body">
+          <h3>一律処方ではなく、自分に合わせた調整ができるか</h3>
+          <p>同じ薬でも体質・進行度によって効果が違う。検査データをもとに処方を細かく調整してくれるクリニックを選びたい。</p>
+        </div>
+      </div>
+      <hr class="checklist-divider">
+      <div class="checklist-item">
+        <div class="checklist-num">03</div>
+        <div class="checklist-body">
+          <h3>長期間続けられる価格か</h3>
+          <p>AGA治療は1〜2年以上の継続が前提。初月が安くても月々のコストが高かったり、縛りがあって途中でやめにくい場合は要注意。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>この3つの観点で対面クリニックを比べてみたところ、一つだけ全部当てはまるクリニックがありました。</p>
+    </div>
+
+    <!-- ============================================================
+         ① 銀クリ一択バナー（追加要素）
+         ============================================================ -->
+    <div id="ginkuri-ichitaku" class="ichitaku-block" style="margin:24px 0 0;">
+      <div class="ichitaku-block__head">編集部が都内10院以上を徹底調査した結論</div>
+      <div class="ichitaku-block__body">
+        <p class="ichitaku-block__title">AGA治療は<br><span class="accent">銀クリ一択</span>です。</p>
+        <p class="ichitaku-block__sub">調べれば調べるほど、銀クリ以外の選択肢がなくなります。</p>
+        <!-- 黄色いバナー画像 -->
+        <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/clinic1.webp" alt="銀座総合美容クリニック" style="width:100%;border-radius:6px;margin-bottom:16px;">
+        <div class="ichitaku-reasons">
+          <div class="ichitaku-reason">
+            <div class="ichitaku-reason__num">REASON 01</div>
+            <div class="ichitaku-reason__text">業界唯一のAI特許検査「スキャビジョン」</div>
+          </div>
+          <div class="ichitaku-reason">
+            <div class="ichitaku-reason__num">REASON 02</div>
+            <div class="ichitaku-reason__text">300超パターンの院内調合・一律処方ゼロ</div>
+          </div>
+          <div class="ichitaku-reason">
+            <div class="ichitaku-reason__num">REASON 03</div>
+            <div class="ichitaku-reason__text">初月1,000円〜・縛りなし・都度払いOK</div>
+          </div>
+        </div>
+        <a href="https://t.afi-b.com/visit.php?a=O19748-p521217D&p=3955839v&gclid=test" target="_blank" rel="noopener nofollow" class="ichitaku-cta">
+          銀クリ公式サイトで詳細を見る
+        </a>
+      </div>
+    </div>
+
+
+
+
+    <!-- ============================================================
+         比較表（10院横スクロール・5院表示＋右端ボタンで列展開）
+         ============================================================ -->
+    <div style="margin-top:24px;" id="clinic-table-section">
+      <span style="display:inline-block;background:#1897a0;color:#fff;font-size:10px;font-weight:700;letter-spacing:.15em;padding:3px 12px;border-radius:100px;margin-bottom:8px;">どこよりも詳しく調べました</span>
+      <p style="font-size:17px;font-weight:700;color:#1a1a1a;line-height:1.5;margin-bottom:5px;">都内10院を徹底比較してわかった<br>銀クリが一番の理由</p>
+      <p style="font-size:12px;color:#666;line-height:1.7;margin-bottom:10px;">横にスクロールするか、右端の「＋」で残り5院を展開できます</p>
+
+      <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #c3d8da;border-radius:6px;">
+        <table id="ctTable" style="border-collapse:collapse;font-size:12px;font-family:'Noto Sans JP',sans-serif;white-space:nowrap;">
+
+          <!-- ======= ヘッダー行 ======= -->
+          <tr>
+            <td style="background:#1897a0;color:#fff;font-weight:700;font-size:12px;text-align:center;padding:10px 8px;border:1px solid #c3d8da;position:sticky;left:0;z-index:10;min-width:76px;vertical-align:middle;">編集部<br>おすすめ</td>
+            <!-- 銀クリ -->
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:8px 6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;min-width:116px;vertical-align:middle;">
+              <a href="#clinic01" style="color:#d1291e;font-weight:700;font-size:11px;display:block;line-height:1.4;">
+                <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/clinic01.webp" alt="" style="width:90px;height:auto;margin:0 auto 3px;display:block;">銀座総合美容<br>クリニック
+              </a>
+            </td>
+            <!-- AGAスキン -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:104px;vertical-align:middle;">
+              <a href="#clinic03" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">
+                <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/clinic03.webp" alt="" style="width:80px;height:auto;margin:0 auto 3px;display:block;">AGAスキン<br>クリニック
+              </a>
+            </td>
+            <!-- 湘南 -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:104px;vertical-align:middle;">
+              <a href="#clinic04" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">
+                <img src="https://aga-erabikata.site/wp-content/uploads/2026/03/shonan1.webp" alt="" style="width:80px;height:auto;margin:0 auto 3px;display:block;">湘南美容<br>クリニック
+              </a>
+            </td>
+            <!-- ゴリラ -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-gorilla" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">ゴリラ<br>クリニック</a></td>
+            <!-- Dr.AGA -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-draga" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">Dr.AGA<br>クリニック</a></td>
+            <!-- 折りたたみ5院 -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-clinicfor" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">クリニック<br>フォア</a></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-dclinic" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">Dクリニック<br>TOKYO</a></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-east" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">イースト<br>駅前クリニック</a></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-agahair" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">AGAヘア<br>クリニック</a></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;min-width:100px;vertical-align:middle;"><a href="#clinic-will" style="color:#5f5f5f;font-size:11px;display:block;line-height:1.4;">ウィル<br>AGAクリニック</a></td>
+            <!-- 右端展開ボタン列 -->
+            <td rowspan="6" id="expandBtnCell"
+                style="background:#f1faf9;border:1px solid #c3d8da;vertical-align:middle;text-align:center;padding:0;min-width:52px;cursor:pointer;"
+                onclick="toggleCols()">
+              <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;padding:12px 8px;gap:6px;">
+                <span id="colExpandArrow" style="font-size:18px;color:#1897a0;line-height:1;transition:transform .3s;">▶</span>
+                <span id="colExpandLabel" style="font-size:9px;color:#1897a0;font-weight:700;letter-spacing:.03em;writing-mode:vertical-rl;text-orientation:mixed;">残り5院を見る</span>
+              </div>
+            </td>
+          </tr>
+
+          <!-- ======= ①検査・診断精度 ======= -->
+          <tr>
+            <th style="background:#74bdc2;color:#fff;font-weight:700;font-size:11px;text-align:center;padding:8px 6px;border:1px solid #c3d8da;position:sticky;left:0;z-index:9;vertical-align:middle;">①検査・<br>診断精度</th>
+            <!-- 銀クリ -->
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:8px 6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;vertical-align:middle;">
+              <strong style="color:#d1291e;font-size:12px;">スキャビジョン</strong><br>
+              <span style="font-size:10px;color:#555;">特許AI×600枚撮影<br>毛量を数値化</span><br>
+              <span style="display:inline-block;background:#cc2e23;color:#fff;font-size:8px;font-weight:700;padding:1px 4px;border-radius:2px;margin-top:2px;">業界唯一</span>
+            </td>
+            <!-- AGAスキン -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              マイクロスコープ<br>+視診<br>
+              <span style="font-size:10px;color:#999;">血液検査あり</span>
+            </td>
+            <!-- 湘南 -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              視診・問診のみ<br>
+              <span style="font-size:10px;color:#999;">数値管理なし</span>
+            </td>
+            <!-- ゴリラ -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              マイクロスコープ<br>+頭髪検査<br>
+              <span style="font-size:10px;color:#999;">血液検査無料</span>
+            </td>
+            <!-- Dr.AGA -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              視診・問診のみ<br>
+              <span style="font-size:10px;color:#999;">対面 or オンライン</span>
+            </td>
+            <!-- クリニックフォア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              問診のみ<br>
+              <span style="font-size:10px;color:#999;">完全オンライン</span>
+            </td>
+            <!-- Dクリニック -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              視診・問診<br>
+              <span style="font-size:10px;color:#999;">+定期血液検査</span>
+            </td>
+            <!-- イースト -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              視診・問診のみ<br>
+              <span style="font-size:10px;color:#999;">対面 or オンライン</span>
+            </td>
+            <!-- AGAヘア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              問診のみ<br>
+              <span style="font-size:10px;color:#999;">オンライン中心</span>
+            </td>
+            <!-- ウィル -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              視診・問診のみ<br>
+              <span style="font-size:10px;color:#999;">完全個室</span>
+            </td>
+          </tr>
+
+          <!-- ======= ②処方の個別対応 ======= -->
+          <tr>
+            <th style="background:#74bdc2;color:#fff;font-weight:700;font-size:11px;text-align:center;padding:8px 6px;border:1px solid #c3d8da;position:sticky;left:0;z-index:9;vertical-align:middle;">②処方の<br>個別対応</th>
+            <!-- 銀クリ -->
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:8px 6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;vertical-align:middle;">
+              <strong style="color:#d1291e;font-size:12px;">院内調合</strong><br>
+              <span style="font-size:10px;color:#555;">300超パターンから<br>体質・進行度で調整</span><br>
+              <span style="display:inline-block;background:#cc2e23;color:#fff;font-size:8px;font-weight:700;padding:1px 4px;border-radius:2px;margin-top:2px;">最多</span>
+            </td>
+            <!-- AGAスキン -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              独自薬あり<br>
+              <span style="font-size:10px;color:#999;">複数プランから<br>選択式</span>
+            </td>
+            <!-- 湘南 -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬のみ<br>
+              <span style="font-size:10px;color:#999;">選択式・調整なし</span>
+            </td>
+            <!-- ゴリラ -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬＋注入・<br>レーザー等<br>
+              <span style="font-size:10px;color:#999;">プランから選択</span>
+            </td>
+            <!-- Dr.AGA -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              独自薬あり<br>
+              <span style="font-size:10px;color:#999;">全プラン選択式</span>
+            </td>
+            <!-- クリニックフォア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬のみ<br>
+              <span style="font-size:10px;color:#999;">定期配送プランのみ</span>
+            </td>
+            <!-- Dクリニック -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              独自処方あり<br>
+              <span style="font-size:10px;color:#999;">毎月診察で調整</span>
+            </td>
+            <!-- イースト -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬のみ<br>
+              <span style="font-size:10px;color:#999;">単体購入・選択式</span>
+            </td>
+            <!-- AGAヘア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬のみ<br>
+              <span style="font-size:10px;color:#999;">選択式・明瞭料金</span>
+            </td>
+            <!-- ウィル -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              承認薬のみ<br>
+              <span style="font-size:10px;color:#999;">症状に応じた選択</span>
+            </td>
+          </tr>
+
+          <!-- ======= ③継続しやすさ ======= -->
+          <tr>
+            <th style="background:#74bdc2;color:#fff;font-weight:700;font-size:11px;text-align:center;padding:8px 6px;border:1px solid #c3d8da;position:sticky;left:0;z-index:9;vertical-align:middle;">③継続<br>しやすさ</th>
+            <!-- 銀クリ -->
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:8px 6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;vertical-align:middle;">
+              <strong>初月</strong><strong style="color:#d1291e;font-size:14px;">1,000円~</strong><br>
+              <span style="font-size:10px;color:#555;">縛りなし<br>都度払いOK</span><br>
+              <span style="display:inline-block;background:#cc2e23;color:#fff;font-size:8px;font-weight:700;padding:1px 4px;border-radius:2px;margin-top:2px;">最安</span>
+            </td>
+            <!-- AGAスキン -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月3,700円〜<br>
+              <span style="font-size:10px;color:#999;">コース制あり</span>
+            </td>
+            <!-- 湘南 -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月1,800円〜<br>
+              <span style="font-size:10px;color:#999;">都度払いOK</span>
+            </td>
+            <!-- ゴリラ -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月3,000円〜<br>
+              <span style="font-size:10px;color:#999;">全額返金保証あり</span>
+            </td>
+            <!-- Dr.AGA -->
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月980円〜<br>
+              <span style="font-size:10px;color:#999;">サブスク制</span>
+            </td>
+            <!-- クリニックフォア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月1,760円〜<br>
+              <span style="font-size:10px;color:#999;">定期配送のみ</span>
+            </td>
+            <!-- Dクリニック -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月4,400円〜<br>
+              <span style="font-size:10px;color:#999;">都度払いOK</span>
+            </td>
+            <!-- イースト -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              初月1,650円〜<br>
+              <span style="font-size:10px;color:#999;">単体購入可</span>
+            </td>
+            <!-- AGAヘア -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              月額1,800円〜<br>
+              <span style="font-size:10px;color:#999;">全額返金保証あり</span>
+            </td>
+            <!-- ウィル -->
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">
+              月額3,000円〜<br>
+              <span style="font-size:10px;color:#999;">対面・オンライン可</span>
+            </td>
+          </tr>
+
+          <!-- ======= 3つ全部揃っている？ ======= -->
+          <tr>
+            <th style="background:#74bdc2;color:#fff;font-weight:700;font-size:11px;text-align:center;padding:8px 6px;border:1px solid #c3d8da;position:sticky;left:0;z-index:9;vertical-align:middle;">3つ全部<br>揃っている？</th>
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:8px 6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;vertical-align:middle;">
+              <strong style="color:#d1291e;font-size:13px;">すべて対応</strong><br>
+              <span style="font-size:10px;font-weight:700;">唯一のクリニック</span>
+            </td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査◎<br>処方は選択式<br><span style="font-size:9px;color:#999;">継続費用高め</span></td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は承認薬<br><span style="font-size:9px;color:#999;">データ管理なし</span></td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査◯<br>処方は標準的<br><span style="font-size:9px;color:#999;">返金保証あり</span></td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は標準的<br><span style="font-size:9px;color:#999;">費用安め</span></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は標準的<br><span style="font-size:9px;color:#999;">オンライン専門</span></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査◯<br>処方は標準的<br><span style="font-size:9px;color:#999;">費用やや高め</span></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は標準的<br><span style="font-size:9px;color:#999;">費用安め</span></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は標準的<br><span style="font-size:9px;color:#999;">返金保証あり</span></td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:8px 6px;border:1px solid #c3d8da;font-size:11px;color:#5f5f5f;vertical-align:middle;">検査△<br>処方は標準的<br><span style="font-size:9px;color:#999;">完全個室</span></td>
+          </tr>
+
+          <!-- ======= 公式サイト ======= -->
+          <tr>
+            <th style="background:#e5f5f3;color:#2b5b5f;font-weight:700;font-size:11px;text-align:center;padding:8px 6px;border:1px solid #c3d8da;position:sticky;left:0;z-index:9;vertical-align:middle;">公式サイト</th>
+            <td class="col-always" style="background:#fff7d5;text-align:center;padding:6px;border:1px solid #c3d8da;border-left:2px solid #cc2e23;border-right:2px solid #cc2e23;vertical-align:middle;">
+              <a href="https://t.afi-b.com/visit.php?a=O19748-p521217D&p=3955839v&gclid=test" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#cc2e23;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #960c02);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://t.afi-b.com/visit.php?a=46393a-k521219u&p=3955839v" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://ac.ebis.ne.jp/tr_set.php?argument=GTHGZ4cm&ai=tsd_shounan03" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://gorilla.clinic/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-always" style="background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://www.dr-aga.jp/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://www.clinicfor.life/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://www.dclinic.jp/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://www.eastcl.com/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://aga-hair.jp/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+            <td class="col-extra" style="display:none;background:#fff;text-align:center;padding:6px;border:1px solid #c3d8da;vertical-align:middle;">
+              <a href="https://will-aga.com/" target="_blank" rel="noopener nofollow"
+                 style="display:block;background:#a9a9a9;color:#fff;font-weight:700;font-size:11px;padding:7px 4px;border-radius:4px;text-decoration:none;filter:drop-shadow(0 2px 0 #777);text-align:center;">詳細を見る</a>
+            </td>
+          </tr>
+
+        </table>
+      </div>
+
+      <p style="font-size:10px;color:#999;line-height:1.7;margin-top:8px;">
+        ※ 調査期間：2024年11月〜2025年12月。各院公式サイト・直接取材をもとに編集部が独自集計。料金は税込・最安プランの目安。変更の可能性があります。<br>
+        ※ 銀クリ効果率99.20%は銀座総合美容クリニック公式発表データ（対面診療＋オンライン継続群）。AGAスキンクリニック発毛実感率99.4%は2011〜2013年同クリニック調査。
+      </p>
+    </div>
+
+    <script>
+    function toggleCols() {
+      var extras = document.querySelectorAll('.col-extra');
+      var arrow  = document.getElementById('colExpandArrow');
+      var label  = document.getElementById('colExpandLabel');
+      var isOpen = extras[0].style.display !== 'none';
+      extras.forEach(function(td){ td.style.display = isOpen ? 'none' : ''; });
+      if (isOpen) {
+        arrow.textContent = '▶';
+        label.textContent = '残り5院を見る';
+        document.getElementById('clinic-table-section').scrollIntoView({behavior:'smooth',block:'start'});
+      } else {
+        arrow.textContent = '◀';
+        label.textContent = '閉じる';
+      }
+    }
+    </script>
+
+      </div>
+
+      <p style="font-size:10px;color:#999;line-height:1.7;margin-top:8px;">
+        ※ 調査期間：2024年11月〜2025年12月。各院公式サイト・直接取材をもとに編集部が独自集計。料金は税込・最安プランの目安。変更の可能性があります。<br>
+        ※ 銀クリ効果率99.20%は銀座総合美容クリニック公式発表データ（対面診療＋オンライン継続群）。AGAスキンクリニック発毛実感率99.4%は2011〜2013年同クリニック調査。
+      </p>
+    </div>
+
+    <script>
+    function toggleCols() {
+      var extras = document.querySelectorAll('.col-extra');
+      var arrow  = document.getElementById('colExpandArrow');
+      var cell   = document.getElementById('expandBtnCell');
+      var isOpen = extras[0].style.display !== 'none';
+      extras.forEach(function(td){ td.style.display = isOpen ? 'none' : ''; });
+      if (isOpen) {
+        arrow.textContent = '▶';
+        arrow.style.transform = '';
+        cell.querySelector('span:last-child').textContent = '残り5院を見る';
+        document.getElementById('clinic-table-section').scrollIntoView({behavior:'smooth',block:'start'});
+      } else {
+        arrow.textContent = '◀';
+        cell.querySelector('span:last-child').textContent = '閉じる';
+      }
+    }
+    </script>
+
+
+
+
+    <!-- コメント -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>結果として、上で話した3つの条件が<strong>全部揃っているのは銀クリだけ</strong>でした。</p>
+    </div>
+
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>正直、調べれば調べるほど銀クリ以外の選択肢がなくなっていきました。<br>無料カウンセリングから始められるので、まず一度行ってみることをおすすめします。</p>
+    </div>
+
+    <!-- ===== 銀クリ クリニックBOX ===== -->
+    <div id="clinic01" class="clinic-box clinic-box--yellow" style="margin-top:20px;">
+      <p class="clinic-subtitle">発毛治療にこだわりたい方におすすめ！</p>
+      <p class="clinic-title"><strong>銀座総合美容クリニック</strong></p>
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/clinic1.webp" alt="" style="width:100%;margin-bottom:16px;">
+      <a href="https://t.afi-b.com/visit.php?a=O19748-p521217D&p=3955839v&gclid=test" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table class="plan-table" style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>維持＆予防プラン</strong></th>
+              <th class="green-bg" style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">2,000</span>円/月<br><span style="font-size:12px;color:#666;">（脱毛抑制）</span></td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">9,700</span>円/月<br><span style="font-size:12px;color:#666;">（脱毛抑制・発毛促進）</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span><strong style="color:#cc2e23;">280万人</strong>の治療実績</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span><strong style="color:#cc2e23;">特許技術</strong>の<strong style="color:#cc2e23;">最新検査「スキャビジョン」</strong>を導入</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>AGA<strong style="color:#cc2e23;">専門医</strong>が<strong style="color:#cc2e23;">直接診断</strong></span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>初回価格<strong style="color:#cc2e23;">1,000円</strong>　都度払いOK！契約期間の縛りなし</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>院内調整で<strong style="color:#cc2e23;">進行度に合わせた処方</strong></span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>患者に合わせた<strong style="color:#cc2e23;">300を超える</strong>治療バリエーション</span></div>
+      </div>
+
+      <div class="table-section-title">口コミ</div>
+      <div class="table-inner">
+        <div class="review-item">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon02.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★☆</span> 4.0</p>
+            <p class="review-text">半年間悩み続けて無料カウンセリングを受けました。まずはしっかりヒアリングしてくれ、その後わかりやすい説明があり不安点が解消されました。今すぐに治療は必要ない、ということも分かり本当に安心しました。</p>
+          </div>
+        </div>
+        <div class="review-item" style="border-bottom:none;">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon03.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★★</span> 5.0</p>
+            <p class="review-text">AGAの治療を試したいと思っていきました。ちゃんと話を聞いてくれて親切です。</p>
+          </div>
+        </div>
+      </div>
+      <a href="https://t.afi-b.com/visit.php?a=O19748-p521217D&p=3955839v&gclid=test" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== AGAスキンクリニック ===== -->
+    <div id="clinic03" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">幅広い治療法から選びたい方におすすめ！</p>
+      <p class="clinic-title"><strong>AGAスキンクリニック</strong></p>
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/clinic2.png" alt="" style="width:100%;margin-bottom:16px;">
+      <a href="https://t.afi-b.com/visit.php?a=46393a-k521219u&p=3955839v" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>維持＆予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">6,600</span>円/月<br><span style="font-size:12px;color:#666;">（脱毛抑制）</span></td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">15,400</span>円/月<br><span style="font-size:12px;color:#666;">（脱毛抑制・発毛促進）</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>AGA専門の治療院</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>全国展開で通いやすいクリニック網</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>完全個室・プライバシー重視の診療空間</span></div>
+      </div>
+
+      <div class="table-section-title">口コミ</div>
+      <div class="table-inner">
+        <div class="review-item">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon06.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★☆</span> 4.0</p>
+            <p class="review-text">対応してくれたスタッフさんも親身になって聞いてくださいました。 料金はちょい高めだけど効果がありそうなのは伝わりました。</p>
+          </div>
+        </div>
+        <div class="review-item" style="border-bottom:none;">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon07.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★★</span> 5.0</p>
+            <p class="review-text">いつも丁寧で様子をみながらしっかりお声掛けしてくださるので安心してお任せできます！ 悩みの種の薄毛はもう殆ど改善されました。</p>
+          </div>
+        </div>
+      </div>
+      <a href="https://t.afi-b.com/visit.php?a=46393a-k521219u&p=3955839v" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== 湘南美容クリニック ===== -->
+    <div id="clinic04" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">費用面を重視したい方におすすめ</p>
+      <p class="clinic-title"><strong>湘南美容クリニック</strong></p>
+      <img src="https://aga-erabikata.site/wp-content/uploads/2026/03/shonan1.webp" alt="" style="width:100%;margin-bottom:16px;">
+      <a href="https://ac.ebis.ne.jp/tr_set.php?argument=GTHGZ4cm&ai=tsd_shounan03" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>維持＆予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">3,300</span>円/月<br><span style="font-size:12px;color:#666;">（内服薬）</span></td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">7,980</span>円/月<br><span style="font-size:12px;color:#666;">（内服薬）</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>コスパと実績を重視</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>大手美容クリニックで治療メニューが豊富</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>丁寧なスタッフ対応</span></div>
+      </div>
+
+      <div class="table-section-title">口コミ</div>
+      <div class="table-inner">
+        <div class="review-item">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon03.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★★</span> 5.0</p>
+            <p class="review-text">カウンセリングなども無料ですし、<strong>満足いかないなら全額返金保証なので契約しました</strong>。先生やスタッフさんも良くしてくださっています。土日は予約を取りにくいなと感じます。</p>
+          </div>
+        </div>
+        <div class="review-item" style="border-bottom:none;">
+          <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/icon07.png" alt="">
+          <div>
+            <p class="review-stars"><strong>満足度</strong> <span class="star">★★★★★</span> 5.0</p>
+            <p class="review-text">安心して施術を受けることが出来ました。</p>
+          </div>
+        </div>
+      </div>
+      <a href="https://ac.ebis.ne.jp/tr_set.php?argument=GTHGZ4cm&ai=tsd_shounan03" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+
+    <!-- ===== ゴリラクリニック ===== -->
+    <div id="clinic-gorilla" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">男性専用・全額返金保証あり</p>
+      <p class="clinic-title"><strong>ゴリラクリニック</strong></p>
+      <img src="https://gorilla-clinic.com/wp-content/uploads/2021/12/gorilla_ogp.jpg" alt="ゴリラクリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://gorilla-clinic.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">3,000</span>円/月〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">8,000</span>円/月〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>男性専用クリニックでプライバシーに配慮</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>3ヶ月トライアルで効果なければ<strong style="color:#cc2e23;">全額返金保証</strong></span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>マイクロスコープによる頭皮チェックあり</span></div>
+      </div>
+
+      <a href="https://gorilla-clinic.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== Dr.AGAクリニック ===== -->
+    <div id="clinic-draga" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">全プラン初月980円〜・20%OFFあり</p>
+      <p class="clinic-title"><strong>Dr.AGAクリニック</strong></p>
+      <img src="https://www.dr-aga.jp/wp-content/uploads/2022/09/top_mv_pc.jpg" alt="Dr.AGAクリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://www.dr-aga.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">初月<span class="plan-price">980</span>円〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">初月<span class="plan-price">980</span>円〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>全プラン初月<strong style="color:#cc2e23;">980円〜</strong>で試せる</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>予約から1週間以内来院でさらに<strong style="color:#cc2e23;">20%OFF</strong></span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>オリジナル治療薬「Birth」を提供</span></div>
+      </div>
+
+      <a href="https://www.dr-aga.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== クリニックフォア ===== -->
+    <div id="clinic-clinicfor" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">800万件以上の診療実績・オンライン専門</p>
+      <p class="clinic-title"><strong>クリニックフォア</strong></p>
+      <img src="https://www.clinicfor.life/wp-content/uploads/2020/03/top_kv_hero.jpg" alt="クリニックフォア"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://www.clinicfor.life/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">初月<span class="plan-price">1,760</span>円〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">3,412</span>円/月〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>800万件以上の診療実績（全診療科）</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>最短翌日にお薬が届くオンライン専門</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>土日も初診から24時間対応</span></div>
+      </div>
+
+      <a href="https://www.clinicfor.life/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== Dクリニック TOKYO ===== -->
+    <div id="clinic-dclinic" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">320万人以上の治療実績・丁寧な血液検査</p>
+      <p class="clinic-title"><strong>Dクリニック TOKYO</strong></p>
+      <img src="https://www.dclinic.jp/wp-content/uploads/2022/07/d-clinic_ogp.jpg" alt="Dクリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://www.dclinic.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">4,400</span>円/月〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">11,000</span>円/月〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>定期的な血液検査で安全に治療継続</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>オリジナル治療薬で個別処方対応</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>都度払い制・無理な長期契約なし</span></div>
+      </div>
+
+      <a href="https://www.dclinic.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== イースト駅前クリニック ===== -->
+    <div id="clinic-east" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">全国展開・初月1,650円〜</p>
+      <p class="clinic-title"><strong>イースト駅前クリニック</strong></p>
+      <img src="https://www.eastcl.com/wp-content/uploads/2021/09/east_ogp.jpg" alt="イースト駅前クリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://www.eastcl.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>トライアルプラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">初月<span class="plan-price">1,650</span>円〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">約<span class="plan-price">8,000</span>円/月〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>全国展開・駅近で通いやすい</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>対面・オンライン両方に対応</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>まとめ買いで5〜10%割引</span></div>
+      </div>
+
+      <a href="https://www.eastcl.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== AGAヘアクリニック ===== -->
+    <div id="clinic-agahair" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">料金明瞭・全額返金保証制度あり</p>
+      <p class="clinic-title"><strong>AGAヘアクリニック</strong></p>
+      <img src="https://aga-hair.jp/wp-content/uploads/2021/10/top_mv.jpg" alt="AGAヘアクリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://aga-hair.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">月額<span class="plan-price">1,800</span>円〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">月額<span class="plan-price">3,600</span>円〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>月額1,800円〜と料金が明瞭で安心</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>全額返金保証制度あり</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>土日もオンライン診療対応</span></div>
+      </div>
+
+      <a href="https://aga-hair.jp/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- ===== ウィルAGAクリニック ===== -->
+    <div id="clinic-will" class="clinic-box clinic-box--green">
+      <p class="clinic-subtitle">初月3,000円〜・完全個室診療</p>
+      <p class="clinic-title"><strong>ウィルAGAクリニック</strong></p>
+      <img src="https://will-aga.com/wp-content/uploads/2021/07/will_ogp.jpg" alt="ウィルAGAクリニック"
+           style="width:100%;margin-bottom:16px;border-radius:6px;"
+           onerror="this.style.display='none'">
+      <a href="https://will-aga.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+
+      <div class="table-section-title">料金</div>
+      <div class="table-inner">
+        <table style="width:100%;border-collapse:collapse;">
+          <tbody>
+            <tr>
+              <th style="background:#e3f0fa;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>予防プラン</strong></th>
+              <th style="background:#e4f5f2;text-align:center;padding:8px;font-size:14px;border:1px solid #ccc;"><strong>発毛プラン</strong></th>
+            </tr>
+            <tr>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">月額<span class="plan-price">3,000</span>円〜</td>
+              <td style="text-align:center;padding:8px;border:1px solid #ccc;font-size:14px;">月額<span class="plan-price">9,800</span>円〜</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-section-title">特徴・ポイント</div>
+      <div class="table-inner">
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>完全個室でプライバシーに配慮した診療</span></div>
+        <div class="clinic-check-item"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>対面・オンライン両方に対応</span></div>
+        <div class="clinic-check-item" style="border-bottom:none;"><img src="https://aga-erabikata.site/wp-content/uploads/2025/12/check.png" alt="✓"><span>全国複数院展開で通いやすい</span></div>
+      </div>
+
+      <a href="https://will-aga.com/" target="_blank" rel="noopener nofollow" class="btn-red"><strong>公式サイトで詳細を見る</strong></a>
+    </div>
+
+    <!-- FAQ -->
+    <p class="heading-center mt-80"><span class="teal">AGAについて</span>のよくある質問</p>
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>AGA治療でよく聞かれることを以下にまとめておきました。</p>
+    </div>
+
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_1-2-1024x387.png" alt="" style="width:100%;margin:16px 0 8px;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_2-1-1024x337.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_3-1-1024x387.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_4-1-1024x337.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_5-1-1024x397.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_6-1-1024x387.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_7-1-1024x534.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_8-1-1024x446.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_9-1-1024x337.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_10-1-1024x337.png" alt="" style="width:100%;margin:8px 0;">
+    <img src="https://aga-erabikata.site/wp-content/uploads/2026/01/q_11-1-1024x337.png" alt="" style="width:100%;margin:8px 0;">
+
+    <!-- 締め -->
+    <div class="writer-row mt-60">
+      <img src="https://aga-erabikata.site/wp-content/uploads/2025/12/user.png" alt="阿部">
+      <p>最後まで見てくれてありがとうございます！<br><br>私も薄毛なのですが、このページ作成の依頼が来たとき、<br>運命的なものを感じました。<br>ひとりでも薄毛で悩む人を減らしたいと思っているので、<br>みなさまの助けになっていると嬉しいです。</p>
+    </div>
+
+  </div><!-- /post-content -->
+</div><!-- /page-wrap -->
+
+<footer class="lp-footer">
+  <a href="https://aga-erabikata.site/company/">運営者情報</a>
+  <p class="copyright">© AGA 選び方.</p>
+</footer>
+
+<script>
+function toggleExpand() {
+  var rows = document.getElementById('expandRows');
+  var btn  = document.getElementById('expandBtn');
+  var open = rows.classList.toggle('is-open');
+  btn.classList.toggle('is-open', open);
+  btn.querySelector('.arr').textContent = open ? '▲' : '▼';
+  btn.childNodes[1].textContent = open
+    ? ' 閉じる'
+    : ' 都内その他6院も見る（全11院比較）';
+  if (!open) {
+    document.querySelector('.detail-table-wrap').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+}
+</script>
+
+</body>
+</html>
